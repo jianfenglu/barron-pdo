@@ -1,0 +1,9 @@
+.lake/
+.agents/skills/
+.claude/skills/
+__pycache__/
+*.pyc
+.DS_Store
+.audit-tmp/
+/vendor/LeanAutoformalizationSkills/
+
